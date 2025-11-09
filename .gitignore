@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*$py.class
+
+# Django stuff
+*.log
+*.pot
+*.pyc
+db.sqlite3
+media/
+staticfiles/
+*.mo
+
+# Environment
+.env
+venv/
+env/
+ENV/
+.venv/
+*.env
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyCharm
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Migrations (optional — only ignore if you auto-generate them)
+# **Be careful:** if your team shares DB schema, keep migrations tracked!
+# */migrations/
+# !*/migrations/__init__.py
+
+# Coverage & test
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+htmlcov/
+pytest_cache/
+
+# Cache and temporary files
+*.bak
+*.swp
+*.tmp
+*.log
+__pycache
